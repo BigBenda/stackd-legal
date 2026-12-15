@@ -25,7 +25,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated November 18, 2026</p>
+<p class="date">Last updated December 15, 2026</p>
 
 <p>This policy explains what information the Stackd app collects, why, who it's shared with, and the choices you have. Stackd is operated by Zachary Bender, based in Canada ("we", "us"). If you have questions, contact us at <a href="mailto:stackd.contact@gmail.com">stackd.contact@gmail.com</a>.</p>
 
@@ -43,6 +43,7 @@
 </table>
 <p>We do <strong>not</strong> collect your location, contacts, browsing history, payment card details or advertising identifiers.</p>
 <p><strong>Notes on other players:</strong> notes you write about people you play with are stored for your use only. They're never shown to anyone else. Please keep them about play style, not personal details.</p>
+<p><strong>Photos of players:</strong> if you add a photo to a player in your player book, it's saved only in the Stackd folder on your own device. Stackd never uploads it, and it isn't part of cloud sync, shared hands, feedback or hand analysis, so we never receive, see, store or process it. Your iPhone may include it in your own iCloud or computer backup, which Apple or you control, not us. Deleting the player, deleting your account or removing the app deletes it from the app. Because these photos never reach us, you're responsible for them: only add photos of people who agree to it, and follow the laws where you are and the rules of the card room. Camera and photo library access are only used when you choose to add a photo, or to attach a screenshot to feedback.</p>
 
 <h2>2. How we collect it</h2>
 <ul>
@@ -78,22 +79,23 @@
   <tr><th>Provider</th><th>What they do</th><th>What they receive</th></tr>
   <tr><td>Supabase</td><td>Sign-in and database storage</td><td>Account details, your synced data, feedback</td></tr>
   <tr><td>Render</td><td>Hosts our analysis server</td><td>Hands sent for analysis, server logs</td></tr>
-  <tr><td>Anthropic</td><td>The AI model (Claude) that writes hand analyses</td><td>Only the hand details you submit, not your email or account details</td></tr>
+  <tr><td>Anthropic</td><td>AI models (Claude) that write hand analyses and turn spoken or typed hand descriptions into hands</td><td>Only the hand details you submit, not your email or account details</td></tr>
+  <tr><td>DeepSeek</td><td>The AI model that rates each decision in a hand analysis</td><td>Only the hand details you submit (cards, positions, stacks, bets and the game's blinds), not your email, name, account details, notes or player photos</td></tr>
   <tr><td>RevenueCat</td><td>Manages subscriptions and free trials</td><td>A random account ID and your purchase history from Apple. No email, name or poker data</td></tr>
   <tr><td>Apple</td><td>App distribution, in-app purchases and Sign in with Apple</td><td>Purchase details and sign-in, handled by Apple under its own privacy policy</td></tr>
-  <tr><td>Google</td><td>Sign in with Google (if you use it), and a spreadsheet we use to track our analysis costs</td><td>Sign-in, handled by Google under its own privacy policy. The cost spreadsheet holds only a random account ID, the date, the analysis grade and its cost, never your email, name or hands</td></tr>
+  <tr><td>Google</td><td>Sign in with Google (if you use it), and a spreadsheet we use to track our analysis costs</td><td>Sign-in, handled by Google under its own privacy policy. The cost spreadsheet holds only a random account ID, the date, the analysis grade or accuracy score and its cost, never your email, name or hands</td></tr>
 </table>
 <p><strong>Hands you share.</strong> When you share a hand as a link, we store a copy of that hand (the cards, positions, stack sizes and actions, but not your table's name, your notes or your account details) so the link works. Anyone you give the link to can see the hand. If you share as text, nothing is sent to us.</p>
-<p>Under its commercial terms, Anthropic doesn't use data sent through its API to train its models. We may also disclose information if the law requires it, or to protect the safety of our users or service.</p>
+<p>Under its commercial terms, Anthropic doesn't use data sent through its API to train its models. DeepSeek handles the hand details it receives under its own API terms and privacy policy. We may also disclose information if the law requires it, or to protect the safety of our users or service.</p>
 
 <h2>6. Where your data is stored</h2>
-<p>Stackd is run from Canada, but our service providers store and process data in the United States, and may use other countries too. That means your information may be subject to the laws of those countries, including access by their courts or authorities. We use providers that protect data with contractual safeguards, such as Standard Contractual Clauses where required.</p>
+<p>Stackd is run from Canada, but our service providers store and process data in the United States, and may use other countries too. DeepSeek processes the hand details sent to it in the People's Republic of China. That means your information may be subject to the laws of those countries, including access by their courts or authorities. We use providers that protect data with contractual safeguards, such as Standard Contractual Clauses where required.</p>
 
 <h2>7. How long we keep it</h2>
 <ul>
   <li><strong>Account and poker data:</strong> while your account exists. When you delete your account, it's removed from our database within 30 days.</li>
   <li><strong>Shared hand links:</strong> while your account exists, and removed when you delete your account (the link then stops working).</li>
-  <li><strong>Data on your device:</strong> until you delete it in Settings or remove the app.</li>
+  <li><strong>Data on your device</strong> (including player photos, which only ever exist there): until you delete it in Settings or remove the app.</li>
   <li><strong>Server logs:</strong> up to 30 days.</li>
   <li><strong>Feedback:</strong> up to 12 months, unless it's still needed to fix an issue.</li>
   <li><strong>Subscription records:</strong> kept by Apple and RevenueCat as needed for billing, tax and accounting rules. Cancel your subscription in your Apple ID settings, since deleting your account doesn't cancel it.</li>
